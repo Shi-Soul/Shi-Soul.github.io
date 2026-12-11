@@ -12,14 +12,14 @@
  *   date:     首次公开的年月（取 arXiv 编号），分类标签按它倒序
  */
 window.SITE = {
-  lastUpdated: "2026-10-29", // 更新内容后修改此日期，首页与 CV 页脚同步显示。
+  lastUpdated: "2026-12-11", // 更新内容后修改此日期，首页与 CV 页脚同步显示。
   profile: {
     name: "Weiji Xie",
     nameZh: "谢炜基",
     role: "M.S. student · SJTU",
     tagline: "Robot learning · Reinforcement learning · Embodied AI",
     // 简介格式：**加粗**，==黄色底==，==**加粗并加黄色底**==；删除标记即恢复普通文字。
-    affiliation: 'I’m an M.S. student at <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University (SJTU)</a> supervised by <a href="https://wnzhang.net/">Prof. Weinan Zhang</a>. I am currently interning at <a href="https://www.teleai.com.cn/">TeleAI</a> and working closely with <a href="https://baichenjia.github.io/">Dr. Chenjia Bai</a>.',
+    affiliation: 'I’m an M.S. student at <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University (SJTU)</a> supervised by <a href="https://wnzhang.net/">Prof. Weinan Zhang</a>. I am currently interning at Sharpa. Previously, I worked with <a href="https://baichenjia.github.io/">Dr. Chenjia Bai</a> at <a href="https://www.teleai.com.cn/">TeleAI</a>.',
     statement: "My research interests include **Reinforcement Learning** and **Robotics**, with a current focus on **Humanoid Robots**. Fundamentally, I want to build ==General-Purpose Robots== that can do anything for people.",
     location: "Shanghai, China",
     photo: "media/photo.webp",
@@ -183,7 +183,8 @@ window.SITE = {
       detail: "GPA 4.07 / 4.30 · Rank top 5%" },
   ],
   experience: [
-    { when: "2024.10 – now", title: "Research Intern", org: "TeleAI, China Telecom", logo: "media/logo-teleai.jpg",
+    { when: "2026.12 – now", title: "Intern", org: "Sharpa" },
+    { when: "2024.10 – 2026.11", title: "Research Intern", org: "TeleAI, China Telecom", logo: "media/logo-teleai.jpg",
       advisor: { role: "Supervisor", name: "Dr. Chenjia Bai", url: "https://baichenjia.github.io/" }, detail: "RL-based humanoid motion control; VLA-based loco-manipulation" },
     // { when: "2024.06 – 2024.08", title: "Research Intern", org: "Yunqi Academy of Engineering",
     //   advisor: { role: "Advisor", name: "Prof. Zhenhui Li", url: "https://jessielzh.com/" }, detail: "City Intelligence" },
