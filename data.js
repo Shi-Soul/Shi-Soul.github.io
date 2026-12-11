@@ -20,7 +20,7 @@ window.SITE = {
     tagline: "Robot learning · Reinforcement learning · Embodied AI",
     // 简介格式：**加粗**，==黄色底==，==**加粗并加黄色底**==；删除标记即恢复普通文字。
     affiliation: 'I’m an M.S. student at <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University (SJTU)</a> supervised by <a href="https://wnzhang.net/">Prof. Weinan Zhang</a>. I am a research intern at <a href="https://www.sharpa.com/">Sharpa</a>, supervised by <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a>. Previously, I worked with <a href="https://baichenjia.github.io/">Dr. Chenjia Bai</a> at <a href="https://www.teleai.com.cn/">TeleAI</a>.',
-    statement: "My research interests include **Reinforcement Learning** and **Robotics**, with a current focus on **Humanoid Robots**. Fundamentally, I want to build ==General-Purpose Robots== that can do anything for people.",
+    statement: "My research interests include **Reinforcement Learning** and **Robotics**, with a current focus on **Dexterous hands** and **Humanoid Robots**. Fundamentally, I want to build ==General-Purpose Robots== that can do anything for people.",
     location: "Shanghai, China",
     photo: "media/photo.webp",
     email: "xieweiji249@sjtu.edu.cn",
