@@ -184,7 +184,7 @@ window.SITE = {
   ],
   experience: [
     { when: "2026.12 – now", title: "Research Intern", org: "Sharpa", orgUrl: "https://www.sharpa.com/", logo: "media/logo-sharpa.jpg",
-      advisor: { role: "Supervisor", name: "Kaifeng Zhang", url: "https://alexkfzhang.github.io/" } },
+      advisor: { role: "Supervisor", name: "Kaifeng Zhang", url: "https://alexkfzhang.github.io/" }, detail: "Dexterous Manipulation" },
     { when: "2024.10 – 2026.11", title: "Research Intern", org: "TeleAI, China Telecom", logo: "media/logo-teleai.jpg",
       advisor: { role: "Supervisor", name: "Dr. Chenjia Bai", url: "https://baichenjia.github.io/" }, detail: "RL-based humanoid motion control; VLA-based loco-manipulation" },
     // { when: "2024.06 – 2024.08", title: "Research Intern", org: "Yunqi Academy of Engineering",
