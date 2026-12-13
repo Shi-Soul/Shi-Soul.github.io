@@ -12,7 +12,7 @@
  *   date:     首次公开的年月（取 arXiv 编号），分类标签按它倒序
  */
 window.SITE = {
-  lastUpdated: "2026-12-11", // 更新内容后修改此日期，首页与 CV 页脚同步显示。
+  lastUpdated: "2026-12-13", // 更新内容后修改此日期，首页与 CV 页脚同步显示。
   profile: {
     name: "Weiji Xie",
     nameZh: "谢炜基",
@@ -185,7 +185,7 @@ window.SITE = {
   experience: [
     { when: "2026.12 – now", title: "Research Intern", org: "Sharpa", orgUrl: "https://www.sharpa.com/", logo: "media/logo-sharpa.jpg",
       advisor: { role: "Supervisor", name: "Kaifeng Zhang", url: "https://alexkfzhang.github.io/" }, detail: "Dexterous Manipulation" },
-    { when: "2024.10 – 2026.11", title: "Research Intern", org: "TeleAI, China Telecom", logo: "media/logo-teleai.jpg",
+    { when: "2024.10 – 2026.11", title: "Research Intern", org: "TeleAI, China Telecom", orgUrl: "https://www.teleai.com.cn/", orgLinkText: "TeleAI", logo: "media/logo-teleai.jpg",
       advisor: { role: "Supervisor", name: "Dr. Chenjia Bai", url: "https://baichenjia.github.io/" }, detail: "RL-based humanoid motion control; VLA-based loco-manipulation" },
     // { when: "2024.06 – 2024.08", title: "Research Intern", org: "Yunqi Academy of Engineering",
     //   advisor: { role: "Advisor", name: "Prof. Zhenhui Li", url: "https://jessielzh.com/" }, detail: "City Intelligence" },
