@@ -9,6 +9,11 @@
 
   const Site = {
     S, P, esc,
+    organizationHTML(r) {
+      if (!r.orgUrl) return esc(r.org);
+      const label = esc(r.orgLinkText || r.org);
+      return esc(r.org).replace(label, () => `<a href="${esc(r.orgUrl)}">${label}</a>`);
+    },
     // 简介文本标记：**加粗**、==黄色底==，可嵌套；普通 HTML 仍按文本显示。
     inlineText: (text) => esc(text)
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
